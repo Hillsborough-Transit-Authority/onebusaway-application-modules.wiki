@@ -80,10 +80,15 @@ These fields are specific to Distance-based SIRI deployments:
 These fields are specific to Time-based SIRI deployments:
 
 * **MonitoredVehicleJourney.MonitoredCall.ExpectedArrivalTime** -> The *predicted* arrival time.
+
 * **MonitoredVehicleJourney.MonitoredCall.ExpectedDepartureTime** -> The *predicted* departure time.
+
 * **MonitoredVehicleJourney.MonitoredCall.AimedArrivalTime** -> The *scheduled* arrival times.
+
 * **MonitoredVehicleJourney.MonitoredCall.AimedDepartureTime** -> The *scheduled* departure time.
+
 * **MonitoredVehicleJourney.Monitored** -> `false` if the vehicle/trip in question is not actually being tracked (presumably this is used if you are showing scheduled-only values), `true` if it is being tracked.
+
 * **MonitoredVehicleJourney.Delay** -> The bus's deviation from schedule, in a format per XML conventions.  For example, `<Delay>P0Y0M0DT0H0M15S</Delay>`.
 
 ## References
