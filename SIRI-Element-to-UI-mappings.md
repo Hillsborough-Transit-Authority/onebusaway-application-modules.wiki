@@ -83,7 +83,7 @@ These fields are specific to Time-based SIRI deployments:
 
 * **MonitoredVehicleJourney.MonitoredCall.ExpectedDepartureTime** -> The *predicted* departure time.
 
-* **MonitoredVehicleJourney.MonitoredCall.AimedArrivalTime** -> The *scheduled* arrival times.
+* **MonitoredVehicleJourney.MonitoredCall.AimedArrivalTime** -> The *scheduled* arrival time.
 
 * **MonitoredVehicleJourney.MonitoredCall.AimedDepartureTime** -> The *scheduled* departure time.
 
