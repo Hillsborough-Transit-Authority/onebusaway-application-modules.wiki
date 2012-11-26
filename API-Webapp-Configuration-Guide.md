@@ -23,6 +23,17 @@ Its possible to create an API key directly in your `data-sources.xml` configurat
 
 On application startup, an API key with the specified name will be created if it does not already exist.
 
+If you need to add multiple API keys, add one bean for each new key, such as:
+~~~
+<bean class="org.onebusaway.users.impl.CreateApiKeyAction">
+  <property name="key" value="YOUR_KEY_HERE_1" />
+</bean>
+
+<bean class="org.onebusaway.users.impl.CreateApiKeyAction">
+  <property name="key" value="YOUR_KEY_HERE_2" />
+</bean>
+~~~
+
 ## Troubleshooting
 
 Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
