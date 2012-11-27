@@ -13,6 +13,7 @@ For the existing OBA mobile apps to work with OneBusAway, you must [add the foll
 
 * Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
 * iPhone: org.onebusaway.iphone
+* Windows Phone 7: v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=
 
 The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
 
