@@ -33,6 +33,16 @@ If you need to add multiple API keys, add one bean for each new key, such as:
   <property name="key" value="YOUR_KEY_HERE_2" />
 </bean>
 ~~~
+## Using the existing OBA Mobile Apps with your OBA Server
+
+For the existing OBA mobile apps to work with OneBusAway, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp:
+
+* Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
+* iPhone: org.onebusaway.iphone
+
+The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
+
+We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
 
 ## Troubleshooting
 
