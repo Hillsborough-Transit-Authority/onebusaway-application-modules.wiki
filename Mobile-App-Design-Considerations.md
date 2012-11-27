@@ -16,7 +16,7 @@ For the existing OBA mobile apps to work with OneBusAway, you must [add the foll
 
 The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
 
-We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps to be "regionalized."
+We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
 
 ## The Anatomy of OBA-related Transit APIs
 
