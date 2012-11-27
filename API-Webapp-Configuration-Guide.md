@@ -37,9 +37,11 @@ If you need to add multiple API keys, add one bean for each new key, such as:
 
 For the existing OBA mobile apps to work with OneBusAway, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp:
 
-* Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
-* iPhone: org.onebusaway.iphone
-* Windows Phone 7: v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=
+* **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
+* **iPhone:** `org.onebusaway.iphone`
+* **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
+
+**NOTE:** If you're testing the Windows Phone 7 key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=` - so a sample URL would be: `http://your.oba.server/onebusaway-api-webapp/api/where/agencies-with-coverage.xml?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
 The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
 
