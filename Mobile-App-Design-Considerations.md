@@ -9,7 +9,7 @@ You might even want to contact the developers and see if you can pitch in to add
 
 ## Using the existing OBA Mobile Apps with your OBA Server
 
-For the existing OBA mobile apps to work with OneBusAway, you must [add the following keys to the data-sources.xml file](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) for the opentripplanner-api-webapp:
+For the existing OBA mobile apps to work with your OneBusAway server, you must [add the following keys to the data-sources.xml file](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) for the opentripplanner-api-webapp:
 
 * Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
 * iPhone: org.onebusaway.iphone
