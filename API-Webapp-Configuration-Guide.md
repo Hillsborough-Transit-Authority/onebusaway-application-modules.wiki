@@ -43,6 +43,8 @@ For the existing OBA mobile apps to work with OneBusAway, you must add the follo
 
 The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
 
+To be clear, the above keys should NOT be used in your own mobile app, these keys are reserved for the [exiting OBA native open-source mobile apps](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations).
+
 We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
 
 ## Troubleshooting
