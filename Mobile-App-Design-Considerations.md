@@ -7,6 +7,17 @@ Before you start your own app, check out the existing open-source OneBusAway (OB
 
 You might even want to contact the developers and see if you can pitch in to add new features to the existing apps.
 
+## Using the existing OBA Mobile Apps with your OBA Server
+
+For the existing OBA mobile apps to work with OneBusAway, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp:
+
+* Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
+* iPhone: org.onebusaway.iphone
+
+The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
+
+We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps to be "regionalized."
+
 ## The Anatomy of OBA-related Transit APIs
 
 Like many open-source projects, OneBusAway is changing quickly.  Check out the [OBA RESTful API Roadmap] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for a list of APIs that are currently supported in OneBusAway, as well as the plan for what APIs will be supported in the future.
