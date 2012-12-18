@@ -59,7 +59,7 @@ The one piece of configuration you'll typically always need to supply is a `data
     <!-- Database Connection Configuration -->
     <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
         <property name="driverClassName" value="com.mysql.jdbc.Driver" />
-        <property name="url" value="jdbc:mysql://127.0.01/your_database_name?characterEncoding=UTF-8" />
+        <property name="url" value="jdbc:mysql://127.0.0.1/your_database_name?characterEncoding=UTF-8" />
         <property name="username" value="username_goes_here" />
         <property name="password" value="password_goes_here" />
     </bean>
