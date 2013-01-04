@@ -23,7 +23,7 @@ These API's will be kept in their entirety because they have no real-time inform
 * schedule-for-stop - get the full schedule for a stop on a particular day
 * current-time - retrieve the current system time
 
-## OBA API's to Partially Deprecate ##
+## OBA API's to Partially Deprecate/Make Configurable ##
 These API's will be modified to remove any real-time data.  They are to be kept in part because they do provide some useful "Discovery" purposes.
 
 * trip-details - get extended details for a specific trip.  _The ability to receive tripStatus information will be removed._
@@ -33,7 +33,7 @@ These API's will be modified to remove any real-time data.  They are to be kept 
 * trips-for-location - get active trips near a location.  _The ability to receive tripStatus information will be removed._
 * trips-for-route - get active trips for a route.  _The ability to receive tripStatus information will be removed._
 
-## OBA API's to Entirely Deprecate ##
+## OBA API's to Entirely Deprecate/Make Configurable ##
 These API's will be removed in their entirety because they serve no "Discovery" purposes.
 
 * trip-for-vehicle - get extended trip details for current trip of a specific transit vehicle
