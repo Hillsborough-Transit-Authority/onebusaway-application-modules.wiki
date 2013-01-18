@@ -42,7 +42,7 @@ If you need to add multiple API keys, add one bean for each new key, such as:
 
 Please note that the recommended practice for generating new API keys is to use the "Generate a random key" link on the OBA Admin interface in the onebusaway-webapp, as discussed in the first section, so that keys are unique across multiple OBA servers.
 
-## Multi-Region Mobile Apps and API keys
+## Multi-Region Mobile Apps - API Key Management Across Multiple OBA Servers
 
 For an app to work across more than one OBA server instance (e.g., Puget Sound and Tampa), each OBA server will need to have knowledge of the app's API key to permit access to the API.  The question then becomes: "How are keys for multi-region apps generated and shared with OBA servers?"
 
