@@ -62,6 +62,8 @@ For the official OBA mobile apps to work with your OneBusAway server, you must a
 
 **NOTE:** If you're testing the Windows Phone 7 key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=` - so a sample test request URL would be: `http://your.oba.server/onebusaway-api-webapp/api/where/agencies-with-coverage.xml?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
+**NOTE:** There is currently [an issue](https://github.com/OneBusAway/onebusaway-iphone/issues/7) that affects configuring the OBA iPhone app to point at your OBA server. The current workaround - *DON'T* hide the keyboard after entering the API endpoint for your server in the Settings screen.  Instead, after you've typed in the address for your server, just tap the "More" button in the upper-left corner to go back to the previous screen.  If you hide the keyboard, the app may crash and may not properly save your server API address.
+
 **To be clear-** the above keys should *NOT* be used in your own mobile app, these keys are reserved for the [existing OBA native open-source mobile apps](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations).
 
 The official OBA iPhone and Android apps both have options in the "Settings" menus where you can update the OBA server API that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
