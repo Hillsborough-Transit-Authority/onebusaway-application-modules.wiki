@@ -66,7 +66,7 @@ The one piece of configuration you'll typically always need to supply is a `data
 
 Notes:
 * *DO*: Do make sure you've copied the JAR file for your JDBC provider into your webapp classpath.  We only include HSQLDB out of the box.  For example, if you're using Tomcat as your OBA server with MySQL, you can copy the `mysql-connector-java-XXX.XX.jar` file (i.e., the [MySQL JDBC drivers](http://dev.mysql.com/downloads/connector/j/)) into the `/lib` directory of your Tomcat installation (e.g., `C:\Program Files\Apache Software Foundation\Tomcat 6.0\lib`) to add MySQL support to Tomcat.
-* *DO*: Do make sure you've already created the database where appropriate and that the credentials you've supplied work correctly
+* *DO*: Do make sure you've already created the database where appropriate (`org_onebusaway_database` and `org_onebusaway_users` are used in the examples on the [Developer Installation Guide page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide)) and that the credentials you've supplied work correctly
 * *DON'T*: Don't worry about creating the initial tables in the database.  Hibernate should automatically take care of that the first time the application is run.
 
 ### hibernate.dialect
