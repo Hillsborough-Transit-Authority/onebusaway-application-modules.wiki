@@ -76,12 +76,12 @@ This section discusses the process agreed upon by the OBA community for generati
 
 The following rules apply:
 
-1. **Each each app *MUST* use a *SINGLE* API key across multiple OBA servers** - For example, if an app uses the key `hf9823h02h02....` to access the OBA REST API in Puget Sound, it will use the same key `hf9823h02h02....` to access the OBA REST API in Tampa.
+1. **Each each app should use a *SINGLE* API key across multiple OBA servers** - For example, if an app uses the key `hf9823h02h02....` to access the OBA REST API in Puget Sound, it will use the same key `hf9823h02h02....` to access the OBA REST API in Tampa.
 2. **A key that is used across multiple OBA servers *MUST* be a UUID (e.g., it *MUST* be automatically generated using the "Generate a random key" function on the OBA Admin panel)** - UUIDs are guaranteed to be unique across multiple OBA servers, which will avoid key collisions (i.e., different apps using the same API key).
 
 Here's the process we will use for an existing or new 3rd party app to become "multi-region":
 
-1. **The app developer must request an API key from the geographically-closest OBA server admin** - The OBA server admin will ensure that the app developer agrees to the OBA ["Terms of Service (TOS)"](http://www.onebusaway.org/p/OneBusAwayApiServiceTermsOfUse.action), and then will provide an UUID API key (e.g., a key generated using the "Generate a random key" function on the OBA Admin panel in the onebusaway-webapp).
+1. **The app developer should request an API key from the geographically-closest OBA server admin, or the server admin they are currently working with** - The OBA server admin will ensure that the app developer agrees to the OBA ["Terms of Service (TOS)"](http://www.onebusaway.org/p/OneBusAwayApiServiceTermsOfUse.action), and then will provide an UUID API key (e.g., a key generated using the "Generate a random key" function on the OBA Admin panel in the onebusaway-webapp).
 2. **The app developer will contact each regional OBA admin that they want to interface with** - Each regional OBA server admin will again ensure that the the app developer agrees to the TOS for that particular OBA server instance.  The app developer will then provide each regional OBA admin with the original UUID key that was assigned to their app by the original geographically-closest OBA server admin, and each regional OBA server admin will add that UUID key to their OBA server instance.
 
 ## Troubleshooting
