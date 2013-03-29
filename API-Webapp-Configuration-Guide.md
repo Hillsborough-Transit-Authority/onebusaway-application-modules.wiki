@@ -70,7 +70,7 @@ The official OBA iPhone and Android apps both have options in the "Settings" men
 
 We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the official OBA mobile apps "regionalized" to support multiple OBA server instances through the use of a centralized OBA server directory, so users of the apps can seamlessly use the apps in multiple cities.  We will update this wiki with the process of adding your OBA server instance to that directory so your city appears as an available region once the exact methodology and interface is determined.
 
-### Existing or new 3rd party mobile apps - API Key Generation and Sharing Process
+### New 3rd party mobile apps - API Key Generation and Sharing Process
 
 This section discusses the process agreed upon by the OBA community for generating and sharing API keys that will be used with more than one OBA REST API server (e.g., OBA servers in different cities).
 
