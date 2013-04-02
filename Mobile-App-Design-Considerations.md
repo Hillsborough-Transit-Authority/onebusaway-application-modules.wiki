@@ -1,9 +1,10 @@
 Interested in creating a mobile app that uses [OneBusAway](https://github.com/OneBusAway/onebusaway-application-modules/wiki) for real-time transit data?  You're in the right place.
 
 Before you start your own app, check out the existing open-source OneBusAway (OBA) apps to get ideas, and make sure you're not duplicating features that already exist:
- * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
- * [OneBusAway Android mobile app](https://github.com/paulcwatts/onebusaway-android)
- * [OneBusAway Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/)
+ * [iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki) - iphone-app@onebusaway.org
+ * [Android mobile app](https://github.com/paulcwatts/onebusaway-android) - android-app@onebusaway.org
+ * [Windows Phone 7 mobile app](https://onebusawaywp7.codeplex.com/) - wp7@onebusaway.org
+ * [Windows 8](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7) - onebusaway@outlook.com
 
 You might even want to contact the developers and see if you can pitch in to add new features to the existing apps.
 
