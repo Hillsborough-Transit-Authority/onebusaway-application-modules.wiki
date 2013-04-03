@@ -6,7 +6,7 @@ Before you start your own app, check out the existing open-source OneBusAway (OB
  * [Windows Phone mobile app](https://onebusawaywp7.codeplex.com/) - Contact the developers at wp7@onebusaway.org
  * [Windows 8](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7) - Contact the developers at onebusaway@outlook.com
 
-We suggest contacting the developers to see if you can pitch in to add new features to the existing apps.
+You may want to contact the developers to see if you can pitch in to add new features to the existing apps.  Or, create a new OBA app for a new platform!
 
 ## Using the existing OBA Mobile Apps with your OBA Server
 
