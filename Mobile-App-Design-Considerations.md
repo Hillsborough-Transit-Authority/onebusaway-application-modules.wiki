@@ -24,7 +24,7 @@ The existing iPhone and Android apps both have settings where you can update the
 
 To be clear, the above keys should NOT be used in your own mobile app, these keys are reserved for the exiting OBA native open-source mobile apps listed at the top of this section.
 
-We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
+We're currently [working on a way](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
 
 ## The Anatomy of OBA-related Transit APIs
 
