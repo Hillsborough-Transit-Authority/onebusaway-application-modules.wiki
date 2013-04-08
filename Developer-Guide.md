@@ -346,6 +346,9 @@ And check out the other ways to share OneBusAway info via SMS and Phone IVR weba
 Want to create a mobile app for OneBusAway?
 * [Mobile App Design Considerations](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations)
 
+Make your OneBusAway server part of the larger OneBusAway community, including easy access for riders to the mobile apps, by becoming part of the Multi-Region architecture:
+* [Multi-Region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region)
+
 ## Troubleshooting
 
 Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
