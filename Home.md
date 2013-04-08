@@ -11,6 +11,7 @@ The OneBusAway application suite's primary function is to share real-time public
     * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
     * [OneBusAway Android mobile app](https://code.google.com/p/seattle-bus-bot/)
     * [OneBusAway Windows Phone mobile app](https://onebusawaywp7.codeplex.com/)
+    * [OneBusAway GTFS-realtime export](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/api/gtfs-realtime.html)
   * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
 
