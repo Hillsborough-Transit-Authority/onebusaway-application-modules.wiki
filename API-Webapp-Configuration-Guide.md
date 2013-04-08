@@ -60,9 +60,9 @@ For the official OBA mobile apps to work with your OneBusAway server, you must a
 
 * **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
 * **iPhone:** `org.onebusaway.iphone`
-* **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
+* **Windows Phone:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
-**NOTE:** If you're testing the Windows Phone 7 key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=` - so a sample test request URL would be: `http://your.oba.server/onebusaway-api-webapp/api/where/agencies-with-coverage.xml?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
+**NOTE:** If you're testing the Windows Phone app key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=` - so a sample test request URL would be: `http://your.oba.server/onebusaway-api-webapp/api/where/agencies-with-coverage.xml?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
 **To be clear-** the above keys should *NOT* be used in your own mobile app, these keys are reserved for the [existing OBA native open-source mobile apps](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations).
 
@@ -70,7 +70,7 @@ The official OBA iPhone and Android apps both have options in the "Settings" men
 
 **NOTE:** There is currently [an issue](https://github.com/OneBusAway/onebusaway-iphone/issues/7) that affects configuring the OBA iPhone app to point at your OBA server. The current workaround - *DON'T* hide the keyboard after entering the API endpoint for your server in the Settings screen.  Instead, after you've typed in the address for your server, just tap the "More" button in the upper-left corner to go back to the previous screen.  If you hide the keyboard, the app may crash and may not properly save your server API address.
 
-We're currently [working on a way](https://groups.google.com/forum/?fromgroups=#!topic/onebusaway-developers/MsGNjBDdFXs) to make the official OBA mobile apps "regionalized" to support multiple OBA server instances through the use of a centralized OBA server directory, so users of the apps can seamlessly use the apps in multiple cities.  We will update this wiki with the process of adding your OBA server instance to that directory so your city appears as an available region once the exact methodology and interface is determined.
+We're currently [working on a way](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) to make the official OBA mobile apps "regionalized" to support multiple OBA server instances through the use of a centralized OBA server directory, so users of the apps can seamlessly use the apps in multiple cities.
 
 ### New 3rd party mobile apps - API Key Generation and Sharing Process
 
