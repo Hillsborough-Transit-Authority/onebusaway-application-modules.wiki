@@ -7,7 +7,7 @@ The OneBusAway application suite's primary function is to share real-time public
     * [Sign-mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - Same information as the standard web interface, but in a large format for large displays (e.g., large televisions)
     * A mobile-optimized version of the web interface for smart phone mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
-  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API implements a [OneBusAway GTFS-realtime export](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/api/gtfs-realtime.html) feature, and also powers the:
+  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API project implements a [OneBusAway GTFS-realtime export](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/api/gtfs-realtime.html) feature, and also powers the:
     * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki)
     * [OneBusAway Android mobile app](https://github.com/OneBusAway/onebusaway-android)
     * [OneBusAway Windows Phone mobile app](https://onebusawaywp7.codeplex.com/)
