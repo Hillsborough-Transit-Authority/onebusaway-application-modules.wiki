@@ -38,6 +38,10 @@ Also check out the [SIRI Element to UI Mappings](https://github.com/OneBusAway/o
 
 In general, we suggest using the JSON interfaces for OneBusAway.  JSON is a more compact representation of data than XML, and therefore more efficient.  This means less data sent over the wireless network and better battery life for a mobile phone.
 
+### Format of OBA REST API requests and responses
+
+See [OBA REST API documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html).
+
 ### Format of SIRI responses
 
 To conform with the [SIRI standard](http://www.kizoom.com/standards/siri/), XML and JSON element labels are in PascalCase (i.e., not camelCase, where the first letter is lower-case).
