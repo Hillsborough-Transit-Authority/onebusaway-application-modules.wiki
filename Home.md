@@ -12,9 +12,9 @@ The OneBusAway software is current running on HART's virtualized servers.
 
 ## System architecture
 
-![HART OneBusAway Architecture](https://docs.google.com/drawings/d/1k9ReYVW2h82eEZfrFS8cyUagrUTl3Mt3Ps4C0lTVF_k/pub?w=1052&h=659)
+![HART OneBusAway Architecture](https://docs.google.com/drawings/d/10qHn7Fk5eHKn27H6DUok7DgPsFhoooz07VJO1ik_XUQ/pub?w=1052&h=659)
 
-https://docs.google.com/drawings/d/1k9ReYVW2h82eEZfrFS8cyUagrUTl3Mt3Ps4C0lTVF_k/edit?usp=sharing.
+Google Doc for above drawing is [here](https://docs.google.com/drawings/d/10qHn7Fk5eHKn27H6DUok7DgPsFhoooz07VJO1ik_XUQ/edit?usp=sharing).
 
 The OBA Tampa deployment consists of the following components:
 
