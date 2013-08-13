@@ -19,7 +19,7 @@ Google Doc for above drawing is [here](https://docs.google.com/drawings/d/10qHn7
 The OBA Tampa deployment consists of the following components:
 
 * OneBusAway (onebusaway-application-modules - this Github project)
-* [GTFS-realtime feed software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) - retrieves real-time transit data from HART's AVL system and formats it into GTFS-realtime format
+* [GTFS-realtime feed software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) - retrieves real-time transit data from the AVL system and formats it into GTFS-realtime format
 * MySQL Database Server- holds user account information, as well as a cache of transit data
 * XWiki Server - contains the text and images used in the OneBusAway desktop web interface
 
@@ -29,9 +29,9 @@ The following sections discuss the specific technical details and instructions f
 
 As shown by the above architecture figure, data is exchanged between the different components of the system.  This section contains information on the size and frequency of data exchange.  Note that data exchange that happens within the same virtualized server doesn't have an impact on the net data input/output for that server.  Also note that the frequency of data updates for the GTFS-realtime Generator application and OneBusAway server can be adjusted.
 
-### HART OrbCAD SQL Server -> GTFS-realtime Generator
+### OrbCAD SQL Server -> GTFS-realtime Generator
 
-The GTFS-realtime Generator issues a JDBC query to the HART OrbCAD SQL Server to retrieve the current AVL data, and formats it according to the GTFS-realtime spec.
+The GTFS-realtime Generator issues a JDBC query to the OrbCAD SQL Server to retrieve the current AVL data, and formats it according to the GTFS-realtime spec.
 
 * **Frequency** - SQL query is currently executed every 5 seconds.
 
@@ -55,23 +55,31 @@ The many different OBA clients can all request information about static or real-
 
 ## Deployment Instructions - For the OBA Tampa team
 
-**Note:** if you're testing new OBA webapps on your local PC using the CUTR-at-USF OBA code (i.e., this Github project), you must use the full machine name of your USF computer (e.g., USF111111.cutr.usf.edu), and not localhost, when testing from a browser.  This is because the Google Maps API used in OBA is restricted to servers running in the *.usf.edu domain.  To change the valid domains for the Google Maps API key, have someone with credentials change this in the [Google API console](https://code.google.com/apis/console/).
-
-To deploy new WAR files to OBA Tampa server, use the code in this Github repository and the data-sources.xml files [here](https://docs.google.com/open?id=0B8oU647elPShaU9fSDJmR3U5bmM) (note that you'll need to replace the text `<usernameGoesHere>` and `<passwordGoesHere>` with the actual username/password credentials for MySQL in all 3 files).  You'll need to rename each of the XML files to just `data-sources.xml` and put in the respective project `/src/main/resources folders`.
-
+To deploy new WAR files to OBA Tampa server, use the environment set up on the .45 development machine.
 Then, build the projects using the instructions at the primary [OBA Developer Installation page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) (be sure to follow the instructions for building the Google Web Toolkit components).
 
 For the onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp projects, you'll need to right-click on each and do "Export->WAR file".  Select a place to save the WAR file on your local computer, and select the option to "Optimize for Tomcat v6".  Rename the file `onebusaway-api-webapp.war` to `api.war`.
 
-Remote desktop into `onebusaway.forest.usf.edu`.
+Remote desktop into the .41 machine.
 
 Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Stop service`.  Wait for the service to stop.
 
 Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
 
+**Note:** For some reason, when the `onebusaway-webapp` is redeployed Tomcat occasionally loses the registration of the context `/onebusaway-webapp` as the default root context (which allows us to see the OBA website at `oba.gohart.org` instead of `oba.gohart.org/onebusaway-webapp`).  If you get the default Tomcat page at the root context when Tomcat comes back up, follow these steps:
+1. Shut Tomcat back down
+2. Make a backup copy of the file `$TOMCAT_HOME/conf/server.xml`
+2. Edit `$TOMCAT_HOME/conf/server.xml` to remove the `<Context path="" docBase="onebusaway-webapp" debug="0" reloadable="true"></Context>` text from the `<Host />` element
+3. Start Tomcat
+4. Shutdown Tomcat
+5. Restore the backup of the `$TOMCAT_HOME/conf/server.xml` file by replacing the file you just edited with your backup.
+6. Restart Tomcat
+
+The above should get Tomcat to re-map the `/onebusaway-webapp` context to the default root context, so you should see the OneBusAway homepage at the root context again when the server comes back up.
+
 ### Adding real-time data (GTFS-realtime Feed)
 
-We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make HART's AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server `onebusaway.forest.usf.edu`, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
+We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server as OBA, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
 
 To deploy a new version of the HART-GTFS-realtime-Generator software, the following two updated files should be placed in the `C:\OneBusAway\GTFS-realtimeGenerator\application` folder on the server:
 
@@ -82,8 +90,8 @@ Currently, `cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup v
 
 You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
 
-* *http://onebusaway.forest.usf.edu:8088/trip-updates?debug* - For estimate arrival time updates
-* *http://onebusaway.forest.usf.edu:8088/vehicle-positions?debug* - For vehicle positions
+* *http://oba.gohart.org:8088/trip-updates?debug* - For estimate arrival time updates
+* *http://oba.gohart.org:8088/vehicle-positions?debug* - For vehicle positions
 
 To change how often the OneBusAway software refreshes its real-time info from the GTFS-realtime feed, you need to change the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp - for example:
 
