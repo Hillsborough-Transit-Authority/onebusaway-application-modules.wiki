@@ -64,7 +64,7 @@ Remote desktop into the .41 machine.
 
 Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Stop service`.  Wait for the service to stop.
 
-Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp, and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
+Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp (the `api` folder), and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
 
 **Note:** For some reason, when the `onebusaway-webapp` is redeployed Tomcat occasionally loses the registration of the context `/onebusaway-webapp` as the default root context (which allows us to see the OBA website at `oba.gohart.org` instead of `oba.gohart.org/onebusaway-webapp`).  If you get the default Tomcat page at the root context when Tomcat comes back up, follow these steps:
 1. Shut Tomcat back down
@@ -112,15 +112,13 @@ If the HART OrbCAD database server moves to a new servername (or database server
 
 ### XWiki Server
 
-All OBA Tampa desktop browser website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 4.2](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running on onebusaway.forest.usf.edu on port 8081.  It is installed to the location `C:\OneBusAway\XWiki\XWiki_Enterprise_4.2`, and can be started by double-clicking on the file `start_xwiki.bat`, and can be stopped by double-clicking on the file `stop_xwiki.bat`.  `start_xwiki.bat` can be edited to change the port number if needed.  
-
-Currently, `start_xwiki.bat` is executed on server startup via a Windows Task "XWiki".
+All OBA Tampa desktop browser website content (e.g., text, images, etc.) is managed through an XWiki instance ([XWiki Enterprise 5.1](http://enterprise.xwiki.org/xwiki/bin/view/Main/Download)) running in the same Tomcat instance as OBA.  It is deployed as a WAR file in Tomcat under the path `xwiki`, and therefore starts and stops when Tomcat is started and stopped.  
 
 NOTE: if the XWiki port number or IP/servername is changed, the onebusaway-webapp data-sources.xml file will also need to be changed and redeployed to point to the new port number and server.  Since a remote call is made to the XWiki servername from the user's web browser, the XWiki servername in the onebusaway-webapp data-sources.xml file *CANNOT* be `localhost`.  Therefore, even if the image is moved as a whole to a new server, the XWiki servername will still need to be updated to the new public facing XWiki servername.  After modifying the file you'll need to recompile the onebusaway-webapp using the approach documented on the main OBA app modules [developer installation guide wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide), and then redeploy the newly compiled application to the Tomcat server.
 
 ### Database Server
 
-We are currently using [MySQL Community Server](http://www.mysql.com/downloads/) (installed via the MySQL Installer for Windows)) as a database server for all user account info and the transit data cache, running on the onebusaway.forest.usf.edu machine on port 3306.  This database server is only accessible locally from software running on onebusaway.forest.usf.edu, as port 3306 is not currently open in the firewall.  The MySQL server is set up to start via a Windows Service `MySQL-OneBusAway` that starts at Windows startup.
+We are currently using [MySQL Community Server](http://www.mysql.com/downloads/) (installed via the MySQL Installer for Windows)) as a database server for all user account info and the transit data cache, running on HART's VM database server (.44 machine) on port 3306.  The MySQL server is set up to start via a Windows Service `MySQL-OneBusAway` that starts at Windows startup.
 
 ### Mobile App Server Configuration
 
@@ -128,7 +126,7 @@ For the OBA mobile apps to work with OneBusAway, the following keys must exist i
 
 * **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
 * **iPhone:** `org.onebusaway.iphone`
-* **Windows Phone 7:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
+* **Windows Phone:** `v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20=`
 
 These keys have been added to the OBA Tampa server instance.
 
