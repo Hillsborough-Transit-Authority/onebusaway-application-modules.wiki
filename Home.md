@@ -77,6 +77,8 @@ Delete the current WAR files and folders for onebusaway-transit-data-federation 
 
 The above should get Tomcat to re-map the `/onebusaway-webapp` context to the default root context, so you should see the OneBusAway homepage at the root context again when the server comes back up.
 
+Repeat the above process for the .42 and .43 machines.
+
 ### Adding real-time data (GTFS-realtime Feed)
 
 We're using our [HART-GTFS-realtime-Generator software](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki) to make AVL data available to OBA via a GTFS-realtime feed.  This software also runs on the same server as OBA, but uses an embedded [Jetty](http://jetty.codehaus.org/jetty/) web server running on port 8088.
