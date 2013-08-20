@@ -1,6 +1,6 @@
 If you're an admin user for the Tampa OBA instance, you can create "service alerts" via the OBA admin page that users of the OBA website and mobile apps will see when they access a page related to an affected route/stop.  
 
-To access the OBA admin page Service Alerts management page, click [here](http://tampa.onebusaway.org/admin/console/service-alerts!agency.action?agencyId=Hillsborough+Area+Regional+Transit).  You'll be prompted to login (use your ADMIN account) if you're not currently logged in.
+Go to the .41 machine home page, then to "Settings->Admin 'Your powers'->Service Alerts->HART".  You'll be prompted to login (use your ADMIN account) if you're not currently logged in.
 
 You should now see options to:
 
@@ -27,5 +27,7 @@ To specify what is affected, click on the "Add Affects Clause" link.
 * **To specify a stop-specific alerts** - Enter the text `Hillsborough Area Regional Transit` in the "Stop Id" box, followed by an underscore (`_`) and the stop ID.  For example, to specify a service alert for stop 3105, enter the text `Hillsborough Area Regional Transit_3105` in the "Stop Id" box.  Then, click the "Update Affects Clause" button.
 
 To remove the alert, click the "Delete" link at the bottom of the service alert page.  To remove all alerts, return to the main Service Alerts management page and click the "Remove ALL Service Alerts" link.
+
+Note that you'll have to repeat the above process for the .42 and .43 machines.
 
 **KNOWN ISSUES** - For some reason, route-specific alerts are not working.  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
