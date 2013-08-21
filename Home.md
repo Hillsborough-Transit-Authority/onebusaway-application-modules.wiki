@@ -92,8 +92,8 @@ Currently, `cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup v
 
 To test the GTFS-realtime feed, you can see the output in plain text format by visiting the below two links:
 
-* *http://api.tampa.onebusaway.org:8088/trip-updates?debug* - For estimate arrival time updates
-* *http://api.tampa.onebusaway.org:8088/vehicle-positions?debug* - For vehicle positions
+* *http://localhost:8088/trip-updates?debug* - For estimate arrival time updates
+* *http://localhost:8088/vehicle-positions?debug* - For vehicle positions
 
 **NOTE: Apps should *not* use these URLs to retrieve GTFS-realtime data - see the [OBA Tampa 3rd Party Developer Page](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Third-Party-App-Interfaces) for the URLs that developers should use**
 
