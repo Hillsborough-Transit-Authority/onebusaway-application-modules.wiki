@@ -90,10 +90,12 @@ To deploy a new version of the HART-GTFS-realtime-Generator software, the follow
 
 Currently, `cutr-gtfs-realtime-hart-autorun.bat` is executed on server startup via a Windows Task "GTFS-realtime".
 
-You should be able to see the GTFS-realtime feed in plain text format by visiting the below two links:
+To test the GTFS-realtime feed, you can see the output in plain text format by visiting the below two links:
 
-* *http://oba.gohart.org:8088/trip-updates?debug* - For estimate arrival time updates
-* *http://oba.gohart.org:8088/vehicle-positions?debug* - For vehicle positions
+* *http://api.tampa.onebusaway.org:8088/trip-updates?debug* - For estimate arrival time updates
+* *http://api.tampa.onebusaway.org:8088/vehicle-positions?debug* - For vehicle positions
+
+**NOTE: Apps should *not* use these URLs to retrieve GTFS-realtime data - see the [OBA Tampa 3rd Party Developer Page](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Third-Party-App-Interfaces) for the URLs that developers should use**
 
 To change how often the OneBusAway software refreshes its real-time info from the GTFS-realtime feed, you need to change the `data-sources.xml` file in the onebusaway-transit-data-federation-webapp - for example:
 
