@@ -162,6 +162,32 @@ Then, repeat steps #3-7 for machines .42 and .43.
 
 Please see the wiki page [Tampa - Creating Service Alerts](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Creating-Service-Alerts) for detailed instructions on creating service alerts that will be seen by OneBusAway users in Tampa.
 
+### Merging improvements from the main OneBusAway project
+
+We expect the [main OneBusAway project](https://github.com/OneBusAway/onebusaway-application-modules) (that this project is forked from) will continue to be improved over time.  We want to be able to deploy any improvements to the main project here in Tampa.
+
+To make this easy, we are using two branches in OBA Tampa:  `master` and `develop`.  We also have three Git remotes registered in the .45 development machine: `origin` (this Github repo), `upstream` (the main OBA project), and `usf` (the [legacy USF repo](https://github.com/CUTR-at-USF/onebusaway-application-modules) that was used during the OBA Tampa pilot project.  The `usf` remote is only maintained for use with future research-based modifications of OBA.
+
+In the .45 development machine and this Github repo, `master` should remain a clean copy of the `upstream/master` branch.  `develop` is several commits ahead of `master`, which includes Tampa-specific modifications, such as changing the example search text to be Tampa-specific, as well as a Google Analytics key specific to Tampa.
+
+Therefore, to merge improvements from the main OBA project to OBA Tampa, we:
+
+1. pull updates from `upstream\master` to the local .45 machine `master` branch, and
+2. rebase the `develop` branch on the `master`.  
+
+Finally, to update this fork, we push all changes from the .45 machine to this repo (i.e., `origin` on the .45 development machine).  Assuming there are no conflicts during the rebase, this allows us to maintain the Tampa-specific version of OBA in the `develop` branch, with the `master` remaining a copy of `upstream/master`.  If there are conflicts during the rebase, they will need to be manually resolved.
+
+### Contributing improvements back to the main OBA project
+
+The above design also lets us easily submit improvements back to the main OBA project.  For example, we may fix a problem in the OBA Tampa code that is common to all other OBA instances.  We want to submit this in a pull request so that the improvement can be merged into the main OBA project.
+
+To do this, we'll want to follow these steps:
+
+1. Create a new branch `issueX` off of the `master` branch.  This makes sure that only the improvement we want to contribute is included (and not all the OBA Tampa changes).
+2. Make the change to the code, and commit it, including a description of the issue fix (if the change is already in an atomic commit in the `develop` branch, you can also Git `cherry-pick` it into this new issue branch).  Ideally, this should include referencing an issue number that describes the issue in detail on the [main Github OBA issue tracker](https://github.com/OneBusAway/onebusaway-application-modules/issues?state=open).
+3. Push the new issue branch, including the commit with the improvement, to this Github repo (i.e., `origin` from the .45 development machine).
+4. Open a Github pull request to merge this new `issueX` branch into the main OBA `master` branch.
+
 ## Third party App Interfaces
 
 There are two interfaces provided by the software deployed on the server tampa.onebusaway.org that can be used by 3rd party apps to retrieve real-time transit information:
