@@ -197,3 +197,11 @@ There are two interfaces provided by the software deployed on the server tampa.o
 2. OneBusAway REST API
 
 Please see the [Tampa - Third Party App Interfaces](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Third-Party-App-Interfaces) page for details.
+
+## Known limitations
+
+There are a few known limitations to the load-balanced configuration being used in OBA Tampa:
+
+1. Service Alerts - service alerts are not persisted back to the main database used by OBA, but instead maintained internally in the OBA web app.  This means that service alerts must be manually entered on all OBA clones behind the load balancer for them to appear in all user requests.
+2. XWiki content - the XWiki servers (one per clone) are set up as a cluster, which means that when one is updated (and the update is applied to the database) the others should refresh their cache from the database, so they all display the updated information.  We have found that only works sporatically, and that the only way to guarantee that all wikis are updated is to restart Tomcat (so the caches are refreshed).  If a wiki refresh must be forced during production, the clones can be taken off the load balancer and refreshed one-by-one, so there is no interruption to the end users.
+3. Load balancer configuration - the load balancer must be configured for "sticky routes", so that two back-to-back requests from the same client go to the same server.  This is needed so an admin can remotely log into XWiki to make wiki changes on the web site, as well as to make sure that when a user clicks on a service alert header they are directed to more information about the service alert (since UUIDs define each service alert, and per #1 above service alerts aren't persisted back to the main database but maintained per clone).
