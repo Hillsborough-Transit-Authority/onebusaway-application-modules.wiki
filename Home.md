@@ -197,7 +197,3 @@ There are two interfaces provided by the software deployed on the server tampa.o
 2. OneBusAway REST API
 
 Please see the [Tampa - Third Party App Interfaces](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa---Third-Party-App-Interfaces) page for details.
-
-## Third party Mobile Apps
-
-Information about third-party mobile apps for OneBusAway Tampa is available on the [Tampa Third Party Mobile Apps](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Tampa-Third-Party-Mobile-Apps) page.
