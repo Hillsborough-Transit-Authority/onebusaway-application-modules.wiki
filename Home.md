@@ -189,7 +189,7 @@ To do this, we'll want to follow these steps:
 3. Push the new issue branch, including the commit with the improvement, to this Github repo (i.e., `origin` from the .45 development machine).
 4. Open a Github pull request to merge this new `issueX` branch into the main OBA `master` branch.
 
-## Third party App Interfaces
+## Third party Application Programming Interfaces (APIs)
 
 There are two interfaces provided by the software deployed on the server tampa.onebusaway.org that can be used by 3rd party apps to retrieve real-time transit information:
 
