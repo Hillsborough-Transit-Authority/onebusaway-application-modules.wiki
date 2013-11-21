@@ -146,15 +146,17 @@ Every time HART updates their GTFS data, we need to follow the following steps:
    * Put new HART GTFS data in the directory `C:\OneBusAway\HART_GTFS\google_transit.zip`.
    * Execute `org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain` in the OBA project [**onebusaway-transit-data-federation-builder**](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/tree/master/onebusaway-transit-data-federation-builder) with the Program Arguments of `C:\OneBusAway\HART_GTFS\google_transit.zip C:\OneBusAway\bundle` and VM arguments of `-Xmx4000m`.  This will produce new bundle files in the directory `C:\OneBusAway\bundle`.
 
-3. Remote Desktop into the server .41
+3. Remove the .41 machine from the load balancer, to avoid interruption user traffic during the update.
 
-4. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar in the lower-right hand corner of the screen, and select "Stop Service."  This will stop the OBA service and the http://tampa.onebusaway.org website will not be available on that machine until the service is restarted.  You must wait for the service to completely stop, so Tomcat releases the lock on the old transit data files.
+4. Remote Desktop into the server .41
 
-5. Delete any files in the directory `C:\OneBusAway\bundle` on the server.  Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the .41 server (**NOTE** - you cannot just overwrite the files on the server, as not all OBA information will be updated.  You must delete all old files and copy the new files into a clean directory).
+5. Right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar in the lower-right hand corner of the screen, and select "Stop Service."  This will stop the OBA service and the http://tampa.onebusaway.org website will not be available on that machine until the service is restarted.  You must wait for the service to completely stop, so Tomcat releases the lock on the old transit data files.
 
-6. In Remote Desktop on .41, right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://tampa.onebusaway.org website on that machine should become available again with the newly loaded bundle data.  Note it may take the server up to two minutes to fully start.
+6. Delete any files in the directory `C:\OneBusAway\bundle` on the server.  Copy all files from the directory `C:\OneBusAway\bundle` on your computer and paste them using Remote Desktop into the directory `C:\OneBusAway\bundle` on the .41 server (**NOTE** - you cannot just overwrite the files on the server, as not all OBA information will be updated.  You must delete all old files and copy the new files into a clean directory).
 
-Then, repeat steps #3-6 for machines .42 and .43.
+7. In Remote Desktop on .41, right-click on the "OneBusAway - Tomcat 6 Port 80" icon in the status bar again, and select "Start Service."  This will start the OBA service and the http://tampa.onebusaway.org website on that machine should become available again with the newly loaded bundle data.  Note it may take the server up to two minutes to fully start.
+
+Then, repeat steps #3-7 for machines .42 and .43.
 
 ### Creating OBA Service Alerts
 
