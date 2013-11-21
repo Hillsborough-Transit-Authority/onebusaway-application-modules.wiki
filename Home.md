@@ -174,6 +174,7 @@ Therefore, to merge improvements from the main OBA project to OBA Tampa, we:
 
 1. pull updates from `upstream\master` to the local .45 machine `master` branch, and
 2. rebase the `develop` branch on the `master`.  
+3. clean, build, and deploy the new and improved web apps from the `develop` branch
 
 Finally, to update this fork, we push all changes from the .45 machine to this repo (i.e., `origin` on the .45 development machine).  Assuming there are no conflicts during the rebase, this allows us to maintain the Tampa-specific version of OBA in the `develop` branch, with the `master` remaining a copy of `upstream/master`.  If there are conflicts during the rebase, they will need to be manually resolved.
 
