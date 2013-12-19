@@ -64,16 +64,7 @@ Remote desktop into the .41 machine.
 
 Stop the Tomcat server by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Stop service`.  Wait for the service to stop.
 
-Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp (the `api` folder), and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
-
-**Note:** For some reason, when the `onebusaway-webapp` is redeployed Tomcat occasionally loses the registration of the context `/onebusaway-webapp` as the default root context (which allows us to see the OBA website at `oba.gohart.org` instead of `oba.gohart.org/onebusaway-webapp`).  If you get the default Tomcat page at the root context when Tomcat comes back up, follow these steps:
-1. Shut Tomcat back down
-2. Make a backup copy of the file `$TOMCAT_HOME/conf/server.xml`
-2. Edit `$TOMCAT_HOME/conf/server.xml` to remove the `<Context path="" docBase="onebusaway-webapp" debug="0" reloadable="true"></Context>` text from the `<Host />` element
-3. Start Tomcat
-4. Shutdown Tomcat
-5. Restore the backup of the `$TOMCAT_HOME/conf/server.xml` file by replacing the file you just edited with your backup.
-6. Restart Tomcat
+Delete the current WAR files and folders for onebusaway-transit-data-federation webapp, onebusaway-api-webapp (the `api` folder), and the onebusaway-webapp from the server directory `C:\Program Files\Apache Software Foundation\Tomcat 6.0\webapps`.  Place the 3 new WAR files in this directory, and unzip all 3 WAR file using 7-zip to their respective folder names (e.g., `onebusaway-webapp` for onebusaway-webapp.war).  Then re-start Tomcat by right-clicking on the `OneBusAway - Tomcat port 80` icon in the lower-right hand corner of the screen and then clicking `Start service`.  This may take several minutes for the server to initialize and the website to come back up.  If 10 minutes or more have passed without a response, please check the Tomcat error log at `C:\Program Files\Apache Software Foundation\Tomcat 6.0\logs`.
 
 The above should get Tomcat to re-map the `/onebusaway-webapp` context to the default root context, so you should see the OneBusAway homepage at the root context again when the server comes back up.
 
