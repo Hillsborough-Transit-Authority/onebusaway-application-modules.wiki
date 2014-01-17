@@ -16,6 +16,8 @@ We offer two types of GTFS-realtime feeds for HART data:
 
 See more details on the Tampa GTFS-realtime feed implementation on the [project wiki](https://github.com/CUTR-at-USF/HART-GTFS-realtimeGenerator/wiki).
 
+No key is required for the GTFS-realtime feed.
+
 ## OneBusAway REST Application Programming Interface (API)
 
 The OBA REST API is used to retrieve targeted real-time information for a specific bus stop or route.  Typically this interface is used by mobile apps to retrieve information about a specific bus stop or route that the mobile app user has requested.
