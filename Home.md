@@ -55,8 +55,8 @@ The many different OBA clients can all request information about static or real-
 
 ## Deployment Instructions - For the OBA Tampa team
 
-[In House Deployment Instructions]
-[Cloud Deployment Notes]
+[In House Deployment Instructions](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Local+Deployment
+[Cloud Deployment Notes](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/Cloud+Deployment)
 
 ### Adding real-time data (GTFS-realtime Feed)
 
