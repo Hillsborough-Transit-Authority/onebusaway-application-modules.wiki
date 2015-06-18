@@ -219,6 +219,7 @@ show "at stop" if and only if:
     distance_in_miles to immediate next stop < T
 
 Current Parameter Values:
+
     Parameter	Value
     D	 .5 miles
     N	 3 stops
