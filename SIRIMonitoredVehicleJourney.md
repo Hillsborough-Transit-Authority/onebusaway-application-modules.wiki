@@ -8,7 +8,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
       <!-- The 'fully qualified' route name (GTFS agency ID + route ID) for the trip the vehicle is serving. Not intended to be customer-facing. -->
-      <LineRef>MTA NYCT_B63</LineRef>
+      <LineRef>Hillsborough Area Regional Transit_1</LineRef>
 
 
       <!-- The GTFS direction for the trip the vehicle is serving -->
@@ -24,12 +24,12 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
     <!-- The GTFS trip ID for trip the vehicle is serving, prefixed by the GTFS agency ID -->
-    <DatedVehicleJourneyRef>MTA NYCT_20110102EA_087800_B63_0002_B63_19</DatedVehicleJourneyRef>
+    <DatedVehicleJourneyRef>Hillsborough Area Regional Transit_20110102EA_087800_B63_0002_B63_19</DatedVehicleJourneyRef>
       </FramedVehicleJourneyRef>
 
 
       <!-- The GTFS Shape_ID, prefixed by GTFS Agency ID -->
-      <JourneyPatternRef>MTA NYCT_B630152</JourneyPatternRef>
+      <JourneyPatternRef>Hillsborough Area Regional Transit_10152</JourneyPatternRef>
 
 
       <!-- The GTFS route_short_name -->
@@ -37,15 +37,15 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
       <!-- GTFS Agency_ID -->
-      <OperatorRef>MTA NYCT</OperatorRef>
+      <OperatorRef>Hillsborough Area Regional Transit/OperatorRef>
 
 
       <!-- The GTFS stop ID for the first stop on the trip the vehicle is serving, prefixed by Agency ID  -->
-      <OriginRef>MTA_801131</OriginRef>
+      <OriginRef>Hillsborough Area Regional Transit_801131</OriginRef>
 
 
       <!-- The GTFS stop ID for the last stop on the trip the vehicle is serving, prefixed by Agency ID -->
-      <DestinationRef>MTA_801042</DestinationRef>
+      <DestinationRef>Hillsborough Area Regional Transit_801042</DestinationRef>
 
 
       <!-- The GTFS trip_headsign for the trip the vehicle is serving -->
@@ -58,7 +58,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
       <!-- SituationRef, present only if there is an active service alert covering this call -->
       <SituationRef>
-        <SituationSimpleRef>MTA NYCT_8d065d76-2813-46ee-b024-20f956232831</SituationSimpleRef>
+        <SituationSimpleRef>Hillsborough Area Regional Transit8d065d76-2813-46ee-b024-20f956232831</SituationSimpleRef>
       </SituationRef>
 
 
@@ -86,11 +86,11 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
       <!-- The vehicle ID, preceded by the GTFS agency ID -->
-      <VehicleRef>MTA NYCT_7582</VehicleRef>
+      <VehicleRef>Hillsborough Area Regional Transit_7582</VehicleRef>
 
 
       <!-- Depending on the system's level of confidence, the GTFS block_id the bus is serving. Please see "Transparency of Block vs. Trip-Level Assignment" section below  -->
-      <BlockRef>MTA NYCT_20120902CE_JG_24900_B35-26-JG_1503</BlockRef>
+      <BlockRef>Hillsborough Area Regional Transit_20120902CE_JG_24900_B35-26-JG_1503</BlockRef>
 
 
       <!-- Call data about a particular stop -->
@@ -101,7 +101,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
     <!-- The GTFS stop ID of the stop prefixed by agency_id -->
-    <StopPointRef>MTA_308214</StopPointRef>
+    <StopPointRef>Hillsborough Area Regional Transit_6968</StopPointRef>
 
 
     <!-- The ordinal value of the visit of this vehicle to this stop, always 1 in this implementation -->
@@ -117,7 +117,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
     <Extensions>
 
 
-      <!-- The MTA Bus Time extensions to show distance of the vehicle from the stop -->
+      <!-- The OneBusAway extensions to show distance of the vehicle from the stop -->
       <Distances>
 
 
@@ -151,7 +151,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
 
 
       <!-- The GTFS stop ID of the stop -->
-      <StopPointRef>MTA_308215</StopPointRef>
+      <StopPointRef>Hillsborough Area Regional Transit_6968</StopPointRef>
 
 
       <!-- The ordinal value of the visit of this vehicle to this stop, always 1 in this implementation -->
@@ -166,7 +166,7 @@ The XML below illustrates the *SIRI MonitoredVehicleJourney* element.  Other not
       <Extensions>
 
 
-        <!-- The MTA Bus Time extensions to show distance of the vehicle from the stop -->
+        <!-- The OneBusAway extensions to show distance of the vehicle from the stop -->
         <Distances>
 
 
