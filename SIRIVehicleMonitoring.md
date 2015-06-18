@@ -22,14 +22,14 @@ with the following GET parameters:
 
 ## SIRI VehicleMonitoring Responses
 
-The XML below illustrates the SIRI VehicleMonitoring response.   The comments in the XML below document the meaning of each of the XML elements that are unique to the SIRI VehicleMonitoring call.  Much of the interesting data is contained inside the MonitoredVehicleJourney element, which has [its own documentation](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney).
+The XML below illustrates the SIRI VehicleMonitoring response.   The comments in the XML below document the meaning of each of the XML elements that are unique to the SIRI VehicleMonitoring call.  Much of the interesting data is contained inside the MonitoredVehicleJourney element, which has [its own documentation](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIMonitoredVehicleJourney).
 
     <!-- SIRI container elements -->
     <Siri version="1.3" xmlns="http://www.siri.org.uk/siri">
       <ServiceDelivery>
 
 
-    <!-- The timestamp on the MTA Bus Time server at the time the request was fulfilled -->
+    <!-- The timestamp on the OneBusAway server at the time the request was fulfilled -->
     <ResponseTimestamp>2011-01-28T14:22:48-05:00</ResponseTimestamp>
 
 
