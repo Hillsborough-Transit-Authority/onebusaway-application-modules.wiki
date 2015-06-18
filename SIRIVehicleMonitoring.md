@@ -19,3 +19,58 @@ with the following GET parameters:
 * **MaximumNumberOfCallsOnwards** - Limit on the number of OnwardCall elements for each vehicle when VehicleMonitoringDetailLevel=calls
 * **MaximumStopVisits** - an upper bound on the number of buses to return in the results.
 * **MinimumStopVisitsPerLine** - a lower bound on the number of buses to return in the results per line/route (assuming that many are available)
+
+## SIRI VehicleMonitoring Responses
+
+The XML below illustrates the SIRI VehicleMonitoring response.   The comments in the XML below document the meaning of each of the XML elements that are unique to the SIRI VehicleMonitoring call.  Much of the interesting data is contained inside the MonitoredVehicleJourney element, which has [its own documentation](http://bustime.mta.info/wiki/Developers/SIRIMonitoredVehicleJourney).
+
+    <!-- SIRI container elements -->
+    <Siri version="1.3" xmlns="http://www.siri.org.uk/siri">
+      <ServiceDelivery>
+
+
+    <!-- The timestamp on the MTA Bus Time server at the time the request was fulfilled -->
+    <ResponseTimestamp>2011-01-28T14:22:48-05:00</ResponseTimestamp>
+
+
+    <!-- SIRI container for VehicleMonitoring response data -->
+    <VehicleMonitoringDelivery version="1.3">
+
+
+      <!-- Same as above.  Required by the SIRI spec. -->
+      <ResponseTimestamp>2011-01-28T14:22:48-05:00</ResponseTimestamp>
+      <!-- The time until which the response data is valid until. -->
+      <ValidUntil>2011-01-28T14:23:48-05:00</ValidUntil>
+
+
+      <!-- SIRI container for data about a particular vehicle -->
+      <VehicleActivity>
+
+
+        <!-- The timestamp of the last real-time update from the particular vehicle -->
+        <RecordedAtTime>2011-01-28T14:22:30-05:00</RecordedAtTime>
+
+
+        <!-- A MonitoredVehicleJourney element for a vehicle in revenue service. Please See the MonitoredVehicleJourney page for a thorough discription -->
+        <MonitoredVehicleJourney>
+          ...
+        </MonitoredVehicleJourney>
+      </VehicleActivity>
+
+
+      <!-- The next vehicle. -->
+      <VehicleActivity>
+        <RecordedAtTime>2011-01-28T14:22:43-05:00</RecordedAtTime>
+
+
+        <!-- A complete MonitoredVehicleJourney element. See the MonitoredVehicleJourney page for more information-->
+        <MonitoredVehicleJourney>...</MonitoredVehicleJourney>
+      </VehicleActivity>
+
+
+      ... More VehicleActivity elements
+
+
+        </VehicleMonitoringDelivery>
+      </ServiceDelivery>
+    </Siri>
