@@ -219,12 +219,12 @@ show "at stop" if and only if:
     distance_in_miles to immediate next stop < T
 
 Current Parameter Values:
-**Parameter**	**Value**
-D	 .5 miles
-N	 3 stops
-E	 .5 miles
-P	 500 feet
-T	 100 feet
+    Parameter	Value
+    D	 .5 miles
+    N	 3 stops
+    E	 .5 miles
+    P	 500 feet
+    T	 100 feet
 
 ## Transparency of Block vs. Trip-Level Assignment
 
