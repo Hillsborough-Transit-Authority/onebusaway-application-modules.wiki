@@ -4,13 +4,13 @@ The SIRI VehicleMonitoring ("SIRI VM") call allows the developer to request info
 
 It is accessible at the following URLs:
 
-* [http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=](http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=
+* [http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=](http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=)
 * [http://tampa.onebusaway.org/siri/stop-monitoring.json?key=](http://tampa.onebusaway.org/siri/stop-monitoring.json?key=)
 
 Please note that the calls made without either a VehicleRef or LineRef produces quite a load on the system, so use them sparingly. Any developers found to be making repeated calls (e.g. at less than  30 second intervals) for all vehicles in the system may find their key revoked.
 
 with the following GET parameters:
-* key - your OneBusaway developer API key (required). 
+* *key* - your OneBusaway developer API key (required). 
 * OperatorRef - the GTFS agency ID to be monitored (optional).  Currently Hillsborough Area Regional Transit
 * VehicleRef - the ID of the vehicle to be monitored (optional).  This is the 4-digit number painted on the side of the bus, for example 7560. Response will include all buses if not included. 
 * LineRef - a filter by 'fully qualified' route name, GTFS agency ID + route ID (optional).
