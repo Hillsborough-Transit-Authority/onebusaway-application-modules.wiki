@@ -58,8 +58,8 @@ One thing SIRI did not (originally) cover is the "distance away" (rather than ti
 
 The SIRI web service calls implemented by OneBusAway are:
 
-    [VehicleMonitoring](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIVehicleMonitoring): real-time information about one, many, or all vehicles tracked by the system.
-    [StopMonitoring](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIStopMonitoring): real-time information about vehicles serving a particular stop.
+* [VehicleMonitoring](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIVehicleMonitoring): real-time information about one, many, or all vehicles tracked by the system.
+* [StopMonitoring](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIStopMonitoring): real-time information about vehicles serving a particular stop.
 
 The results of these two calls have many of the same elements; they simply represent different slices through the same pie.
 
