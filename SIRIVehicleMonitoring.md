@@ -4,8 +4,8 @@ The SIRI VehicleMonitoring ("SIRI VM") call allows the developer to request info
 
 It is accessible at the following URLs:
 
-* [http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=<KEY>](http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=<KEY>
-* [http://tampa.onebusaway.org/siri/stop-monitoring.json?key=<KEY>](http://tampa.onebusaway.org/siri/stop-monitoring.json?key=<KEY>)
+* [http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=](http://tampa.onebusaway.org/siri/vehicle-monitoring.xml?key=
+* [http://tampa.onebusaway.org/siri/stop-monitoring.json?key=](http://tampa.onebusaway.org/siri/stop-monitoring.json?key=)
 
 Please note that the calls made without either a VehicleRef or LineRef produces quite a load on the system, so use them sparingly. Any developers found to be making repeated calls (e.g. at less than  30 second intervals) for all vehicles in the system may find their key revoked.
 
