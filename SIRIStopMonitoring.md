@@ -35,7 +35,7 @@ Other notes about the particularities of *StopMonitoring* data is shown after th
       <ServiceDelivery>
 
 
-    <!-- The timestamp on the MTA Bus Time server at the time the request was fulfilled -->
+    <!-- The timestamp on the OneBusAway server at the time the request was fulfilled -->
     <ResponseTimestamp>2011-01-28T14:49:58-05:00</ResponseTimestamp>
 
 
