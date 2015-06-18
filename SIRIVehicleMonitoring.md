@@ -15,14 +15,14 @@ with the following GET parameters:
 * **VehicleRef** - the ID of the vehicle to be monitored (optional).  This is the 4-digit number painted on the side of the bus, for example 7560. Response will include all buses if not included. 
 * **LineRef** - a filter by 'fully qualified' route name, GTFS agency ID + route ID (optional).
 * **DirectionRef** - a filter by GTFS direction ID (optional).  Either 0 or 1.
-* **VehicleMonitoringDetailLevel** - Determines whether or not the response will include the stops ("calls" in SIRI-speak) each vehicle is going to make (optional).  To get calls data, use value calls, otherwise use value normal (default is normal).
-* **MaximumNumberOfCallsOnwards** - Limit on the number of OnwardCall elements for each vehicle when VehicleMonitoringDetailLevel=calls
+* **VehicleMonitoringDetailLevel** - Determines whether or not the response will include the stops ("calls" in SIRI-speak) each vehicle is going to make (optional).  To get calls data, use value *calls*, otherwise use value *normal* (default is *normal*).
+* **MaximumNumberOfCallsOnwards** - Limit on the number of *OnwardCall* elements for each vehicle when *VehicleMonitoringDetailLevel=calls*
 * **MaximumStopVisits** - an upper bound on the number of buses to return in the results.
 * **MinimumStopVisitsPerLine** - a lower bound on the number of buses to return in the results per line/route (assuming that many are available)
 
 ## SIRI VehicleMonitoring Responses
 
-The XML below illustrates the SIRI VehicleMonitoring response.   The comments in the XML below document the meaning of each of the XML elements that are unique to the SIRI VehicleMonitoring call.  Much of the interesting data is contained inside the MonitoredVehicleJourney element, which has [its own documentation](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIMonitoredVehicleJourney).
+The XML below illustrates the SIRI VehicleMonitoring response.   The comments in the XML below document the meaning of each of the XML elements that are unique to the SIRI VehicleMonitoring call.  Much of the interesting data is contained inside the *MonitoredVehicleJourney* element, which has [its own documentation](https://github.com/Hillsborough-Transit-Authority/onebusaway-application-modules/wiki/SIRIMonitoredVehicleJourney).
 
     <!-- SIRI container elements -->
     <Siri version="1.3" xmlns="http://www.siri.org.uk/siri">
