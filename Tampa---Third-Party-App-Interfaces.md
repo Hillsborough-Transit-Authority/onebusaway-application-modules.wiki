@@ -2,7 +2,7 @@ The following two sections discuss the details of real-time transit information 
 
 ## GTFS-realtime feed
 
-A GTFS-realtime contains a snapshot of the real-time status of the entire system.  Typically, this interface is used by other servers to retrieve data for all routes and buses.  See the [GTFS-realtime spec](https://developers.google.com/transit/gtfs-realtime/) for more documentation on the GTFS-realtime format.
+A GTFS-realtime contains a snapshot of the real-time status of the entire system.  Typically, this interface is used by other servers to retrieve data for all routes and buses.  This feed is used to provide real-time information to OneBusAway and Google Maps.  See the [GTFS-realtime spec](https://developers.google.com/transit/gtfs-realtime/) for more documentation on the GTFS-realtime format.
 
 We offer two types of GTFS-realtime feeds for HART data:
 
