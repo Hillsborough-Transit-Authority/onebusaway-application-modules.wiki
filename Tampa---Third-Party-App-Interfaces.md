@@ -65,7 +65,7 @@ The results of these two calls have many of the same elements; they simply repre
 
 ### JSON and XML
 
-While the SIRI standard specifies XML as an interchange format, it incurs a substantial penalty in data-transfer and processing requirements. In contrast, [JSON](http://json.org/) (Javascript Object Notation) is a lightweight data-interchange format. Human-readable, lightweight, and easy to parse, JSON offers an alternative. Thus, OneBusaway provides both XML and JSON versions of its API.
+While the SIRI standard specifies XML as an interchange format, it incurs a substantial penalty in data-transfer and processing requirements. In contrast, [JSON](http://json.org/) (Javascript Object Notation) is a lightweight data-interchange format. Human-readable, lightweight, and easy to parse, JSON offers an alternative. Thus, OneBusAway provides both XML and JSON versions of its API.
 
 
 ## HART GTFS data
