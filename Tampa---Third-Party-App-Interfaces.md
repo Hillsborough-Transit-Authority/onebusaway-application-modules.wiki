@@ -70,4 +70,4 @@ While the SIRI standard specifies XML as an interchange format, it incurs a subs
 
 ## HART GTFS data
 
-All IDs (tripIDs, stopIDs, etc.) for the above real-time data match with HART's static GTFS data.  You can download HART's GTFS data from a link on [HART's Developer Page](http://www.gohart.org/developers/).  Check out the [GTFS Reference page](https://developers.google.com/transit/gtfs/reference) for more info on GTFS format.
+All IDs (tripIDs, stopIDs, etc.) for the above real-time data match with HART's static GTFS data.  You can download HART's GTFS data from [HART's website](http://gohart.org/google/google_transit.zip).  Check out the [GTFS Reference page](https://developers.google.com/transit/gtfs/reference) for more info on GTFS format.
