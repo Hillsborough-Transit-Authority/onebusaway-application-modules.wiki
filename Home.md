@@ -1,4 +1,6 @@
-This is project is OneBusAway software modified for HART's Tampa, FL deployment.
+This is project is OneBusAway software modified for HART's original Tampa, FL deployment.  
+
+**NOTE** - This system has since been moved to Amazon EC2.
 
 If you're looking for the main OneBusAway (OBA) project, please see the [OneBusAway Application Suite wiki](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
 
